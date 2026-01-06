@@ -1,0 +1,128 @@
+:root {
+    --purple-700: hsl(257, 40%, 49%);
+    --magenta-400: hsl(300, 69%, 71%);
+}
+
+body {
+    background-color: var(--purple-700);
+    background-image: url(images/bg-mobile.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 2rem;
+    text-align: center;
+    color: white;
+    font-family: 'Open Sans', sans-serif;
+    width: 100%;
+    height: 100vh;
+    display: grid;
+}
+
+/* 
+* {
+    border: 1px solid red;
+} */
+
+header {
+    margin-bottom: 5rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+header .logo {
+    width: 100%;
+    /* height: fit-content; */
+}
+
+header .logo img {
+    display: block;
+    width: 10rem;
+}
+
+.content {
+    margin-bottom: 3rem;
+}
+
+.content .hero {
+    margin-bottom: 3rem;
+}
+
+.content .hero img {
+    width: 100%;
+}
+
+.content .btn {
+    min-width: 14rem;
+    border-radius: 30px;
+    padding: .8rem;
+    background-color: white;
+    border: none;
+    color: var(--purple-700);
+    margin-top: 1.5rem;
+    transition: background-color .3s ease;
+    transition: color .3s ease;
+    border: none;
+}
+
+.content .btn:hover {
+    color: white;
+    background-color: var(--magenta-400);
+    cursor: pointer;
+}
+
+.footer {
+    margin-top: auto;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding-bottom: 2rem;
+}
+
+.footer i {
+    font-size: 2rem;
+}
+
+.footer i:hover {
+    color: var(--magenta-400);
+    transition: color .3s ease;
+}
+
+@media screen and (min-width: 768px) {
+    body {
+        background-image: url(images/bg-desktop.svg);
+    }
+
+    header, main, footer {
+        max-width: 1280px;
+        margin: 0 auto;
+    }
+
+    header {
+        width: 100%;
+    }
+
+    header .logo {
+        margin-right: 100%;
+    }
+
+    .content {
+        display: flex;
+        gap: 2rem;
+        align-content: center;
+    }
+
+    .content .hero {
+        flex: 1;
+        margin-bottom: 0;
+    }
+    .content .text {
+        flex: 1;
+        text-align: left;
+        margin-top: 2rem;
+    }
+
+    .footer {
+        justify-content: flex-end;
+        width: 100%;
+    }
+
+}
